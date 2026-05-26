@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero is-fullheight-with-navbar" style="background: linear-gradient(135deg, #0f172a, #111827, #7f1d1d); border-radius: 20px;">
+    <div class="hero-body">
+        <div class="container has-text-centered">
+
+            <p class="title is-1 has-text-white" style="font-weight:900;">
+                DriveFix Cloud
+            </p>
+
+            <p class="subtitle is-4 has-text-grey-lighter">
+                Plataforma empresarial para refaccionaria automotriz
+            </p>
+
+            <br>
+
+        <div class="columns is-centered is-multiline">
+
+    <div class="column is-4">
+        <a href="/productos" class="box has-text-centered" style="border-top: 6px solid #ef4444;">
+            <p class="title is-4">🚗 DriveFix</p>
+            <p>Catálogo y CRUD de refacciones</p>
+        </a>
+    </div>
+
+    <div class="column is-4">
+        <a href="http://TU_IP:8069" class="box has-text-centered" style="border-top: 6px solid #f97316;">
+            <p class="title is-4">📦 Odoo</p>
+            <p>ERP para ventas e inventario</p>
+        </a>
+    </div>
+
+    <div class="column is-4">
+        <a href="http://TU_IP:5004" class="box has-text-centered" style="border-top: 6px solid #38bdf8;">
+            <p class="title is-4">☁️ Nextcloud</p>
+            <p>Nube privada empresarial</p>
+        </a>
+    </div>
+
+    <div class="column is-4">
+        <a href="http://TU_IP:19999" class="box has-text-centered" style="border-top: 6px solid #22c55e;">
+            <p class="title is-4">📊 Netdata</p>
+            <p>Monitoreo del servidor</p>
+        </a>
+    </div>
+
+    <div class="column is-4">
+        <a href="http://TU_IP:9000" class="box has-text-centered" style="border-top: 6px solid #a855f7;">
+            <p class="title is-4">🐳 Portainer</p>
+            <p>Administración visual de Docker Swarm</p>
+        </a>
+    </div>
+
+    <div class="column is-4">
+        <a href="http://TU_IP:5091/api/productos" class="box has-text-centered" style="border-top: 6px solid #eab308;">
+            <p class="title is-4">🔌 API DriveFix</p>
+            <p>Servicios JSON para productos</p>
+        </a>
+    </div>
+
+</div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

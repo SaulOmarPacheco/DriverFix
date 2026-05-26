@@ -1,34 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    <title>DriveFix</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+
+    <title>DriveFix Cloud</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
+
 <body style="background-color:#111827; min-height:100vh;">
 
-<nav class="navbar" style="background-color:#b91c1c;">
-    <div class="navbar-brand">
-        <a class="navbar-item has-text-white has-text-weight-bold" href="/">
-            DriveFix
-        </a>
-    </div>
-</nav>
+    <!-- NAVBAR -->
+    <nav class="navbar"
+        style="background: linear-gradient(90deg,#7f1d1d,#dc2626);">
 
-<section class="hero" style="background:#1f2937;">
-    <div class="hero-body has-text-centered">
-        <p class="title has-text-white">Refacciones automotrices</p>
-        <p class="subtitle has-text-grey-light">
-            Catálogo de productos, inventario y administración
-        </p>
-    </div>
-</section>
+        <div class="container">
 
-<section class="section">
-    <div class="container">
-        {% block content %}{% endblock %}
-    </div>
-</section>
+            <div class="navbar-brand">
+
+                <a class="navbar-item has-text-white has-text-weight-bold is-size-4"
+                    href="/">
+
+                    <i class="fa-solid fa-car"></i>
+                    &nbsp;
+                    DriveFix Cloud
+
+                </a>
+
+            </div>
+
+            <div class="navbar-menu is-active">
+
+                <div class="navbar-end">
+
+                    <a class="navbar-item has-text-white"
+                        href="/">
+
+                        Inicio
+
+                    </a>
+
+                    <a class="navbar-item has-text-white"
+                        href="/productos">
+
+                        Catálogo
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero"
+        style="background:#1f2937; border-bottom:4px solid #dc2626;">
+
+        <div class="hero-body has-text-centered">
+
+            <p class="title is-1 has-text-white">
+
+                DriveFix Cloud
+
+            </p>
+
+            <p class="subtitle is-4 has-text-grey-light">
+
+                Plataforma empresarial automotriz
+
+            </p>
+
+            <br>
+
+            <a href="/productos"
+                class="button is-danger is-medium">
+
+                <i class="fa-solid fa-shop"></i>
+                &nbsp;
+                Entrar al catálogo
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONTENIDO -->
+    <section class="section">
+
+        <div class="container">
+
+            {% block content %}{% endblock %}
+
+        </div>
+
+    </section>
 
 </body>
+
 </html>

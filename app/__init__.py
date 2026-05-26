@@ -29,11 +29,6 @@ app.register_blueprint(
 )
 
 @app.route('/')
+@app.route('/')
 def index():
-
-    productos = Producto.query.all()
-
-    return render_template(
-        'index.html',
-        productos=productos
-    )
+    return render_template('portal.html')
