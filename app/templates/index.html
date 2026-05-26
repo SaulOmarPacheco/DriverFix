@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="level">
+    <div class="level-left">
+        <h2 class="title has-text-white">Productos disponibles</h2>
+    </div>
+    <div class="level-right">
+        <a href="{{ url_for('productos.nuevo_producto') }}" class="button is-warning">
+            + Nuevo producto
+        </a>
+    </div>
+</div>
+
+<div class="columns is-multiline">
+    {% for p in productos %}
+    <div class="column is-one-third">
+        <div class="card" style="height:100%;">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="{{ p.imagen }}" alt="{{ p.nombre }}">
+                </figure>
+            </div>
+
+            <div class="card-content">
+                <p class="title is-4">{{ p.nombre }}</p>
+                <p class="subtitle is-6">{{ p.marca }}</p>
+
+                <p><strong>Categoría:</strong> {{ p.categoria }}</p>
+                <p><strong>Stock:</strong> {{ p.stock }}</p>
+                <p><strong>Descripción:</strong> {{ p.descripcion }}</p>
+
+                <br>
+
+                <p class="title is-3 has-text-danger">
+                    ${{ p.precio }}
+                </p>
+            </div>
+
+            <footer class="card-footer">
+                <a href="{{ url_for('productos.editar_producto', id=p.id) }}" class="card-footer-item">
+                    Editar
+                </a>
+                <a href="{{ url_for('productos.eliminar_producto', id=p.id) }}" class="card-footer-item has-text-danger">
+                    Eliminar
+                </a>
+            </footer>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
